@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ViewBindingProject</string>
+    <string name="nim">Masukan NIM Anda</string>
+    <string name="nama">Masukan Nama Lengkap Anda</string>
+    <string name="hasil">Hasil Inputan</string>
+    <string name="simpan">Simpan</string>
+    <string name="title">Pendataan Mahasiswa</string>
+
+</resources>
